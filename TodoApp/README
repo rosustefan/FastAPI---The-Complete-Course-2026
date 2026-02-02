@@ -1,0 +1,2 @@
+# Generate random SECRET_KEY using Ubuntu WSL
+openssl rand -hex 32
